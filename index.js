@@ -1,5 +1,3 @@
-
-
 const MovieForm = document.querySelector("#search-movie")
 const movieInput = document.querySelector("#movie-input")
 const movieHub = document.querySelector("#movie-hub")
